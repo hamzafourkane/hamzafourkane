@@ -1,62 +1,111 @@
-# Hamza Fourkane
+<div align="center">
 
-Élève-ingénieur en 5e année à l'EMSI (Informatique et Réseaux), basé à Salé, au Maroc. Je cherche un PFE de six mois à partir de février 2027, en développement full-stack ou en IA appliquée.
+<!-- En-tête animé avec Typing SVG -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=2000&pause=1000&color=2B5876&center=true&vCenter=true&width=600&lines=Bonjour,+je+suis+Hamza+Fourkane;Software+Engineer;AI+%26+Backend+Developer;Bienvenue+sur+mon+profil+GitHub+!" alt="Typing SVG" />
+</a>
 
-Je développe surtout avec Java et Spring Boot, ASP.NET Core, Python et FastAPI, et côté interface avec React et Angular. J'ai fait trois stages (SNRT, Geofondat, Agence Nieme Conseil) et je suis certifié Oracle Java SE 17. En ce moment, j'apprends Flutter.
+<br>
 
-## Ce que j'utilise
+<!-- Badges de contact -->
+<a href="https://www.linkedin.com/in/hamza-fourkane-5731222b3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:Hamzafourkane1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-| Domaine | Technologies |
-|---|---|
-| Langages | Java, C#, Python, JavaScript, TypeScript, PHP |
-| Backend | Spring Boot, ASP.NET Core, FastAPI, Node.js |
-| Frontend | React, Angular, Next.js, HTML et CSS, Tailwind CSS |
-| Bases de données | MySQL, PostgreSQL, SQL Server, Oracle, MongoDB, Redis |
-| IA | Ollama (modèles de langage en local), RAG, ChromaDB |
-| Outils | Git, GitHub, Docker, Linux |
-| En cours d'apprentissage | Flutter |
+</div>
 
-## Projets
+<br>
 
-### LeagueSphere
+### 👨‍💻 À propos de moi
 
-Application web pour gérer un championnat de football, réalisée en binôme avec Mohamed Amine. Les équipes, les matchs et les scores sont gérés par un administrateur, et le classement se recalcule dès qu'un match est terminé. Un tableau de bord montre le leader, la progression du championnat et les derniers résultats. Les supporters ont un fil d'actualité avec commentaires et mentions « j'aime », et ils votent sur l'issue des matchs à venir.
+> 💡 **Vision :** Ingénieur logiciel passionné par la conception d'architectures robustes (C#, Java) et l'intégration de l'Intelligence Artificielle (RAG, LLM). Je transforme des problématiques métiers complexes en solutions technologiques performantes.
 
-Stack : ASP.NET Core MVC, C#, Entity Framework Core, SQL Server, ASP.NET Core Identity, Razor, Bootstrap.
+* 🎓 Actuellement en **5ème année d'ingénierie (Informatique et Réseaux)** à l'EMSI Rabat.
+* 🔍 À la recherche d'un **Stage PFE (6 mois)** en Ingénierie Logicielle / IA à partir de début 2027.
+* ☕ Certifié **Oracle Certified Professional (OCP) Java SE 17 Developer**.
+* 🧠 Fort intérêt pour l'IA générative locale (Ollama) et les architectures orientées objet.
+* 🤝 Ouvert aux opportunités de PFE, n'hésitez pas à me contacter !
 
-<!-- Ajouter ici le lien du dépôt LeagueSphere -->
+---
 
-### HealthTrack
+### 🛠️ Stack Technique
 
-Plateforme de télésurveillance médicale. Elle suit des constantes vitales en temps réel et signale automatiquement les valeurs anormales. Chaque base a un rôle : MySQL pour les données structurées, MongoDB pour les mesures, Redis pour le temps réel.
+**🖥️ Backend & IA**
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,py,fastapi,nodejs,php" />
+  </a>
+</p>
 
-Stack : MySQL, MongoDB, Redis.
+**🌐 Frontend & Mobile**
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,ts,js,tailwind,flutter" />
+  </a>
+</p>
 
-<!-- Ajouter ici le lien du dépôt HealthTrack -->
+**🗄️ Bases de données & DevOps**
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,git,github,linux" />
+  </a>
+</p>
 
-## Expérience
+---
 
-**SNRT, stagiaire ingénieur logiciel et IA** (août à septembre 2026)
-Système de gestion de contenus audiovisuels avec FastAPI et React, auquel j'ai ajouté une recherche qui utilise un modèle de langage installé en local (Ollama, ChromaDB).
+### 🚀 Projets Phares
 
-**Geofondat, stagiaire en développement web** (septembre à octobre 2025)
-Application de gestion sur mesure pour suivre les commandes, les fournisseurs et l'inventaire des machines.
+| 📌 Projet | 📝 Description | ⚙️ Technologies |
+| :--- | :--- | :--- |
+| **LeagueSphere** | Plateforme web de gestion de championnats de football avec création de classements automatisés et rôles sécurisés. | `C#` `.NET 10` `Entity Framework` `SQL Server` |
+| **MAM Intelligent (RAG)** | Système intelligent de Media Asset Management avec pipeline RAG complet et recherche hybride sémantique. | `Python` `FastAPI` `Ollama` `ChromaDB` `React` |
+| **HealthTrack** | Plateforme IoT de télésurveillance médicale utilisant une architecture de données hybride pour le temps réel. | `MySQL` `MongoDB` `Redis` |
 
-**Agence Nieme Conseil, stagiaire en développement web** (mai à juin 2024)
-Pages et fonctionnalités de sites web en HTML, CSS, JavaScript et PHP, en équipe, avec Git.
+---
 
-## Certifications
+### 💼 Expériences Professionnelles
 
-- Oracle Certified Professional, Java SE 17 Developer (Oracle, septembre 2026)
-- Introduction to Big Data (UC San Diego, mai 2026)
-- Agile Project Management (Google, mars 2026)
-- Python for Data Science, AI and Development (IBM, mars 2026)
-- React Native (Meta, janvier 2026) et React Basics (Meta, décembre 2025)
-- Software Engineering: Software Design and Project Management (HKUST, avril 2025)
-- The Unix Workbench (Johns Hopkins University, décembre 2024)
-- Interactivity with JavaScript (University of Michigan, décembre 2024)
+<details>
+  <summary><b>🤖 Stagiaire Ingénieur Logiciel & IA — SNRT</b> <i>(Août 2026 - Sept 2026)</i></summary>
+  <ul>
+    <li>Conception et développement full-stack d'un système intelligent de Media Asset Management (MAM).</li>
+    <li>Mise en place d'un pipeline RAG et d'une architecture de recherche hybride sécurisée.</li>
+    <li><b>Stack :</b> FastAPI, React, Ollama (LLM local), ChromaDB.</li>
+  </ul>
+</details>
 
-## Me contacter
+<details>
+  <summary><b>💻 Stagiaire Développement Web — Geofondat</b> <i>(Sept 2025 - Oct 2025)</i></summary>
+  <ul>
+    <li>Développement d'une application sur mesure pour digitaliser les processus internes (commandes, fournisseurs).</li>
+    <li>Mise en place d'une architecture robuste basée sur une API REST.</li>
+    <li><b>Stack :</b> Java, Spring Boot.</li>
+  </ul>
+</details>
 
-- Email : Hamzafourkane1@gmail.com
-- LinkedIn : https://www.linkedin.com/in/hamza-fourkane-5731222b3/
+<details>
+  <summary><b>🌐 Stagiaire Développement Web — Agence Nieme conseil</b> <i>(Mai 2024 - Juin 2024)</i></summary>
+  <ul>
+    <li>Développement de pages et fonctionnalités de sites web au sein d'une équipe.</li>
+    <li><b>Stack :</b> HTML/CSS, JavaScript, PHP, Git.</li>
+  </ul>
+</details>
+
+---
+
+### 🏆 Certifications Principales
+
+* 🥇 **Oracle Certified Professional:** Java SE 17 Developer — *Oracle*
+* 🥈 **Python for Data Science, AI & Development** — *IBM*
+* 🥉 **Object-Oriented Programming in C++** — *EPFL*
+* 🎖️ **Software Design & Project Management** — *HKUST*
+* 🎖️ **Introduction to Big Data** — *UC San Diego*
+* 🎖️ **Agile Project Management** — *Google*
+
+---
+
+### 📊 Statistiques GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hamzafourkane&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Statistiques GitHub" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamzafourkane&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés" height="180"/>
+</p>
