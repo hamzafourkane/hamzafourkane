@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banniere.svg" width="100%" alt="Hamza Fourkane — Ingénierie logicielle, backend et IA appliquée · Salé, Maroc">
+  <img src="./banniere.svg" width="100%" alt="Hamza Fourkane — Ingénierie logicielle · Salé, Maroc">
 </p>
 
 <p align="center">
