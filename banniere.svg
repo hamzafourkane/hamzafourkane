@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-labelledby="titre description">
   <title id="titre">Hamza Fourkane</title>
-  <desc id="description">Ingénierie logicielle, backend et IA appliquée. Salé, Maroc.</desc>
+  <desc id="description">Élève-ingénieur Full-Stack et IA. Java, Spring Boot, React et Python. Salé, Maroc.</desc>
   <defs>
     <radialGradient id="fond" cx=".8" cy=".6" r=".75">
       <stop stop-color="#11384e"/><stop offset=".72" stop-color="#0b1524"/><stop offset="1" stop-color="#090f18"/>
@@ -41,8 +41,8 @@
       <rect x="57" y="56" width="40" height="4" rx="2" fill="#72f5cb"/>
       <text x="113" y="65" font-size="19" letter-spacing="3" fill="#72f5cb">SALÉ · MAROC</text>
       <text x="52" y="154" fill="#f5f8ff" font-weight="700" font-size="66" letter-spacing="-2.5">Hamza Fourkane<tspan fill="#72f5cb">.</tspan></text>
-      <text x="56" y="203" font-size="29" fill="#d1e0f1">Ingénierie logicielle</text>
-      <text x="57" y="246" font-size="23" fill="#72f5cb" font-family="Consolas,monospace">Backend / IA appliquée</text>
+      <text x="56" y="203" font-size="29" fill="#d1e0f1">Élève-ingénieur Full-Stack &amp; IA</text>
+      <text x="57" y="246" font-size="21" fill="#72f5cb" font-family="Consolas,monospace">Java · Spring Boot · React · Python</text>
     </g>
   </g>
 </svg>

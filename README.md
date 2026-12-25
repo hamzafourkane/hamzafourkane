@@ -10,15 +10,22 @@
   <a href="https://github.com/hamzafourkane?tab=repositories"><strong>Tous mes dépôts ↗</strong></a>
 </p>
 
-> **Stage de fin d’études · Février 2027 · 5 à 6 mois au Maroc**<br>
-> Je cherche à rejoindre une équipe qui développe des services backend en Java ou des applications de recherche par IA.
+<!-- presentation:start -->
 
-Je suis **Hamza**, élève-ingénieur en dernière année à l’**EMSI Rabat**, certifié **Oracle Java SE 17**. Deux questions ont guidé mes derniers projets. Comment retrouver une archive audio à partir d’une question en langage naturel ? Comment faire circuler une commande entre plusieurs services sans les obliger à avancer au même rythme ?
+> **PFE de 6 mois · Février 2027** · Rabat, Casablanca ou en hybride<br>
+> Développement full-stack, IA ou ingénierie des données
+
+Élève-ingénieur en dernière année à l’EMSI Rabat (DDSI) et certifié Oracle OCP Java SE 17, je développe des applications avec **Java, Spring Boot, React et Python**, du suivi de commandes à la recherche dans des archives audio.
+
+**Projet de fin d’année en cours.** Je développe une plateforme distribuée de traitement des transactions avec Spring Boot et Kafka. Je travaille sur la traçabilité de chaque opération et la prévention des doublons.
+
+<!-- presentation:end -->
 
 ## Projets à explorer
 
 | Projet | Ce qu’on peut suivre dans le code |
 | --- | --- |
+| [**API bancaire Spring Boot**](https://github.com/hamzafourkane/spring-boot-banking-api) | Un virement effectué via GraphQL apparaît dans l’historique consulté en gRPC. REST, GraphQL, gRPC et SOAP utilisent les mêmes règles métier. |
 | [**UrgenceNet**](https://github.com/hamzafourkane/urgencenet-streaming-lakehouse) | Le parcours des événements hospitaliers, de l’ingestion avec Kafka au calcul d’indicateurs et à l’analyse de graphes avec Spark. |
 | [**Order Kafka Service**](https://github.com/hamzafourkane/order-kafka-service) | La publication d’une commande par une API Spring Boot et sa lecture par deux groupes de consommateurs indépendants. |
 | [**Détection des maladies des plantes**](https://github.com/hamzafourkane/classification-des-plantes) | La préparation d’une image de feuille, sa classification avec TensorFlow et la consultation de l’historique dans Streamlit. |
@@ -47,30 +54,38 @@ Pour observer ce découplage, on peut comparer la progression des groupes `inven
 ## Expériences en entreprise
 
 **SNRT · Développement logiciel et IA** · Août à septembre 2026<br>
-J’ai développé une application de recherche dans des archives documentaires et audio. Le moteur fusionne plusieurs classements de résultats avec la méthode RRF, puis un pipeline RAG exploite les documents trouvés avec ChromaDB et des modèles locaux servis par Ollama. J’ai aussi livré les tests et la documentation technique.
+J’ai développé une plateforme de gestion d’archives documentaires et audio (MAM) avec Python, FastAPI et React, déployée sur Linux avec Docker. La recherche hybride fusionne plusieurs classements avec la méthode RRF. Le pipeline RAG utilise ChromaDB et des modèles locaux via Ollama pour répondre aux questions sur les archives. J’ai livré des tests reproductibles et la documentation technique.
 
 **Geofondat · Développement web et systèmes d’information** · Septembre à octobre 2025<br>
-J’ai conçu des API REST en Java et Spring Boot pour centraliser les commandes, les fournisseurs et les équipements. J’ai automatisé les échanges de données entre ces activités pour faciliter leur suivi.
+J’ai analysé les besoins des équipes puis développé des API REST en Java et Spring Boot pour suivre les commandes, les fournisseurs et l’inventaire des équipements. J’ai automatisé les échanges de données entre ces modules reliés à une base SQL.
 
 **Agence Nieme Conseil · Développement web** · Mai à juin 2024<br>
 J’ai développé des formulaires et leur traitement en PHP et MySQL, puis corrigé des anomalies sur des sites clients dans une équipe qui utilisait Git.
 
 ## Environnement technique
 
+<!-- technologies:start -->
+
+**Technologies principales** · Java 17 · Spring Boot · Python · FastAPI · C# / .NET · React · Angular · TypeScript · SQL / PL/SQL · PostgreSQL · Docker · Linux · Git
+
+<!-- technologies:end -->
+
 | Domaine | Technologies | Exemple |
 | --- | --- | --- |
+| Développement full-stack | C# · ASP.NET Core MVC · SQL Server | [LeagueSphere](https://github.com/hamzafourkane/LeagueSphere) |
 | Services distribués | Java · Spring Boot · OpenFeign · Eureka | [Services bancaires](https://github.com/hamzafourkane/microservices-bank-app) |
 | Traitement par lots | Spring Batch · JDBC · H2 | [Import CSV et rapport PDF](https://github.com/hamzafourkane/customer-batch-pipeline) |
 | Messagerie | JMS · ActiveMQ | [Files et abonnements](https://github.com/hamzafourkane/springboot-jms-activemq-service) |
 | Données | PySpark · Kafka · MinIO · Parquet | [UrgenceNet](https://github.com/hamzafourkane/urgencenet-streaming-lakehouse) |
 | Interfaces web | React · Recharts · JavaScript | [HealthTrack](https://github.com/hamzafourkane/SanteConnect) |
+| Applications de bureau | Java Swing · JDBC · MySQL | [BiblioTech](https://github.com/hamzafourkane/gestion-des-bibliotheques) |
 
 <details>
 <summary><strong>Formation, certifications et langues</strong></summary>
 
-- **EMSI Rabat** · Informatique et réseaux, option Développement digital et systèmes d’information, depuis 2024.
+- **EMSI Rabat** · Informatique et réseaux, option Développement digital et systèmes d’information (DDSI), depuis 2024.
 - **ISTA Rabat** · Technicien spécialisé en développement web full-stack, 2022–2024.
-- **Oracle Certified Professional, Java SE 17 Developer** · Septembre 2026.
+- **Oracle Certified Professional (OCP) Java SE 17 Developer** · Septembre 2026.
 - **Introduction to Big Data** · Université de Californie à San Diego, mai 2026.
 - **Python for Data Science, AI & Development** · IBM, mai 2025.
 
