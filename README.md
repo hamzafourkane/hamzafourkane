@@ -15,7 +15,7 @@
 > **PFE de 6 mois · Février 2027** · Rabat, Casablanca ou en hybride<br>
 > Développement full-stack, IA ou ingénierie des données
 
-Élève-ingénieur en dernière année à l’EMSI Rabat (DDSI) et certifié Oracle OCP Java SE 17, je développe des applications avec **Java, Spring Boot, React et Python**, du suivi de commandes à la recherche dans des archives audio.
+Élève-ingénieur en dernière année à l’EMSI Rabat (DDSI), certifié Oracle OCP Java SE 17, je suis spécialisé en développement Full-Stack, en architectures distribuées et en intelligence artificielle appliquée. Mes principales technologies sont **Java, Spring Boot, React et Python**.
 
 **Projet de fin d’année en cours.** Je développe une plateforme distribuée de traitement des transactions avec Spring Boot et Kafka. Je travaille sur la traçabilité de chaque opération et la prévention des doublons.
 
